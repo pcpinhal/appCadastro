@@ -1,5 +1,12 @@
 [
   {
+    "rm": "100000",
+    "nome": "Paulo Cesar",
+    "curso": "DS",
+    "modulo": "13",
+    "email": "paulo.cesar@gmail.com"
+  },
+    {
     "rm": "100001",
     "nome": "Lucas Ferreira",
     "curso": "DS",
